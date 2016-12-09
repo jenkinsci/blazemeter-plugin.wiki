@@ -1,6 +1,30 @@
 #### v2.7
 
 Job DSL support;
+
+
+    job('bza-from-dsl'){
+       steps{
+         blazeMeterTest{
+           jobApiKey 'value-of-your-key-that-is-present-in-credentials'
+           testId 'testId-existing-on-server'
+           notes 'x\nc\nu\ni'
+            /** this note is equal to
+            x
+            c
+            u
+            i
+            **/
+           sessionProperties ''
+           jtlPath ''
+           junitPath ''
+           getJtl false
+           getJunit false
+
+         }
+       }
+    }
+
 OkHttp migration;
 
 #### v2.6

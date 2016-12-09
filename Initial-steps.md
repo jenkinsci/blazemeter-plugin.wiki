@@ -3,3 +3,5 @@
 - select api key;
 - select test;
 - set optional settings;
+  - jmeter properties should be have the following format:"key"="value","key"="value";
+  - also it's possible to add notes to public report: for this purpose use "Notes" text area;

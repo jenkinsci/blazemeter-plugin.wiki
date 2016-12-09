@@ -1,1 +1,1 @@
-Welcome to the blazemeter-plugin wiki!
+BlazeMeter plugin for jenkins CI system allows to integrate [https://www.blazemeter.com/](cloud load tests) with jenkins job.

@@ -1,1 +1,2 @@
 BlazeMeter plugin for jenkins CI system allows to integrate [https://www.blazemeter.com/](cloud load tests) with jenkins job.
+Here is [brief description of plugin](https://wiki.jenkins-ci.org/display/JENKINS/BlazeMeter+Plugin)

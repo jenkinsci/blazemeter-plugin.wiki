@@ -1,0 +1,5 @@
+- add credentials to Jenkins credentials store;
+- add "BlazeMeter" step to job;
+- select api key;
+- select test;
+- set optional settings;

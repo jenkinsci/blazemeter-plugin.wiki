@@ -1,0 +1,42 @@
+Before v.2.7
+
+Use the following sample if going to store Job configuration as Groovy DSL:
+
+    def jobName = 'bzm-dsl'
+    job(jobName) {
+        configure{project-> project/'builders'<< builder(class:'hudson.plugins.blazemeter.PerformanceBuilder'){
+        jobApiKey '<your-actual-key>'
+        serverUrl 'https://a.blazemeter.com'
+        testId '<test which is valid with key>'
+        notes ''
+        sessionProperties ''
+        jtlPath ''
+        junitPath ''
+        getJtl true
+        getJunit true
+        }
+      }
+    }
+
+Since v.2.7
+
+    job('bza-from-dsl'){
+       steps{
+            blazeMeterTest{
+            jobApiKey 'value-of-your-key-that-is-present-in-credentials'
+            testId 'testId-existing-on-server'
+            notes 'x\nc\nu\ni'
+            /** this note is equal to
+             x
+             c
+             u
+             i
+            **/
+            sessionProperties ''
+            jtlPath ''
+            junitPath ''
+            getJtl false
+            getJunit false
+            }
+       }
+    }

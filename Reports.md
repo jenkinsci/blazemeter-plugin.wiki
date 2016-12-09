@@ -1,0 +1,1 @@
+Plugin supports downloading two kinds of reports: junit & jtl.

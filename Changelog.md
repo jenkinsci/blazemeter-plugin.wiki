@@ -1,3 +1,7 @@
+#### v2.8
+
+[Pipeline](https://jenkins.io/doc/book/pipeline/) support;
+
 #### v2.7
 
 Job DSL support;

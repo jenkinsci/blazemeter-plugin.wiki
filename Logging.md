@@ -15,4 +15,4 @@ In case of pipeline, do the following to find log files.
 
 Than in `Step` table click at `Allocate node:Start`
 
-After that - switch to `Workspace` and get into <build-number> folder.
+After that - switch to `Workspace` and get into `build-number` folder.

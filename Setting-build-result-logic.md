@@ -1,0 +1,1 @@
+Depending on test execution result, plugin sets one of the available in jenkins build result: "SUCCESS","UNSTABLE","FAILURE".

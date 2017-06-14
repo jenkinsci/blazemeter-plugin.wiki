@@ -1,0 +1,1 @@
+BlazeMeter test can be stopped/terminated from Jenkins when pressing on "Cancel build" button.

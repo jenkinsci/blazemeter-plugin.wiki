@@ -12,5 +12,7 @@ If you run Freestyle job, than you can use the following url:
 
 In case of pipeline, do the following to find log files.
 - go to `http://<jenkins-host>/job/<job-name>/<build-number>/flowGraphTable/`
+
 Than in `Step` table click at `Allocate node:Start`
+
 After that - switch to `Workspace` and get into <build-number> folder.

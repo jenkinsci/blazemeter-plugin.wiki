@@ -1,3 +1,8 @@
+#### v3.0
+
+[new BlazeMeter api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys)
+NOTE: While plugin still can work with old keys, we strictly recommend to migrate to new api-keys.
+
 #### v2.8
 
 [Pipeline](https://jenkins.io/doc/book/pipeline/) support;

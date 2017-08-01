@@ -1,7 +1,7 @@
 #### v3.0
 
 [new BlazeMeter api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys)  
-Verification environment: Jenkins 2.60.2 LTS
+Verification environment: Jenkins 2.60.2 LTS  
 NOTE: While plugin still can work with old keys, we strictly recommend to migrate to new api-keys.
 
 #### v2.8

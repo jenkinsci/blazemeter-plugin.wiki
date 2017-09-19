@@ -11,7 +11,7 @@ NOTE: While plugin still can work with old keys, we strictly recommend to migrat
 #### v2.7
 
 Job DSL support;
-[OkHttp](square.github.io/okhttp/) migration;
+[OkHttp](https://square.github.io/okhttp/) migration;
 
 #### v2.6
 

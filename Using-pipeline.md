@@ -1,17 +1,17 @@
 **since v3.0 with new API key:**
-    node('master') {
-         stage ('BlazeMeter test'){
-         blazeMeterTest credentialsId:'jenkins_Id_Of_New_API_key',
-         serverUrl:'https://a.blazemeter.com',
-         testId:'53',
-         notes:'',
-         sessionProperties:'',
-         jtlPath:'',
-         junitPath:'',
-         getJtl:false,
-         getJunit:false
-         } 
-    }
+`node('master') {
+     stage ('BlazeMeter test'){
+     blazeMeterTest credentialsId:'jenkins_Id_Of_New_API_key',
+     serverUrl:'https://a.blazemeter.com',
+     testId:'53',
+     notes:'',
+     sessionProperties:'',
+     jtlPath:'',
+     junitPath:'',
+     getJtl:false,
+     getJunit:false
+     }
+}`
 
 `credentialsId` is Jenkins internal unique ID by which credentials (New API keys) are identified from jobs and other configuration.
 
@@ -19,7 +19,7 @@
 
 
 **before v3.0 or v3.0 with old API key:**
-    node('master') {
+`    node('master') {
         stage ('BlazeMeter test'){
         blazeMeterTest jobApiKey:'12z',
         serverUrl:'https://a.blazemeter.com',
@@ -31,7 +31,7 @@
         getJtl:false,
         getJunit:false
         }
-    }
+    }`
 
 `jobApiKey` can be obtained from [BlazeMeter account](https://a.blazemeter.com/app/#/settings/personal)
 `jobApiKey` should present in Credential list.

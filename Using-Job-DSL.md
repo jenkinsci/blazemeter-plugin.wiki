@@ -18,12 +18,36 @@ Use the following samples if going to store Job configuration as Groovy DSL.
       }
     }
 
-###### Since v.2.7
+###### Since v.2.7, v.3.0 with old API key
 
     job('bza-from-dsl'){
        steps{
             blazeMeterTest{
             jobApiKey 'value-of-your-key-that-is-present-in-credentials'
+            testId 'testId-existing-on-server'
+            notes 'x\nc\nu\ni'
+            /** this note is equal to
+             x
+             c
+             u
+             i
+            **/
+            sessionProperties ''
+            jtlPath ''
+            junitPath ''
+            getJtl false
+            getJunit false
+            }
+       }
+    }
+
+
+###### Since v.3.0 with new API key
+
+    job('bza-from-dsl'){
+       steps{
+            blazeMeterTest{
+            credentialsId 'credentials-id-of-new-api-key'
             testId 'testId-existing-on-server'
             notes 'x\nc\nu\ni'
             /** this note is equal to

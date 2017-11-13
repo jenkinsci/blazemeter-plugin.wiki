@@ -1,3 +1,9 @@
+#### v3.1
+
+- added `workspace` selector to job configuration: users can select workspace to fetch tests from.
+
+Verification environment: Jenkins 2.73.2 LTS  
+
 #### v3.0
 
 [new BlazeMeter api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys)  

@@ -1,6 +1,6 @@
 #### v3.1
 
-added `workspace` selector to job configuration: users can select workspace to fetch tests from.
+added `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.
 
 Verification environment: Jenkins 2.73.2 LTS  
 

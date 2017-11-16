@@ -43,6 +43,21 @@ Use the following samples if going to store Job configuration as Groovy DSL.
 
 
 ###### Since v.3.0 with new API key
+    def jobName = 'bzm-dsl'
+        job(jobName) {
+        configure{project-> project/'builders'<< builder(class:'hudson.plugins.blazemeter.PerformanceBuilder'){
+        credentialsId 'credentials-id-of-new-api-key'
+        workspaceId '<workspaceId>'
+        testId '<test which is valid with key>'
+        notes ''
+        sessionProperties ''
+        jtlPath ''
+        junitPath ''
+        getJtl true
+        getJunit true
+        }
+      }
+    }
 
     job('bza-from-dsl'){
        steps{

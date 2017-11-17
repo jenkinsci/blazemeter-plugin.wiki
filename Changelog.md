@@ -1,34 +1,34 @@
-#### v3.1(27.11.2017)
+#### v3.1 - 27.11.2017
 
 added `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.
 
 Verification environment: Jenkins 2.73.2 LTS  
 
-#### v3.0(30.08.2017)
+#### v3.0 - 30.08.2017
 
 [new BlazeMeter api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys)  
 Verification environment: Jenkins 2.60.2 LTS  
 NOTE: While plugin still can work with old keys, we strictly recommend to migrate to new api-keys.
 
-#### v2.8(20.04.2017)
+#### v2.8 - 20.04.2017
 
 [Pipeline](https://jenkins.io/doc/book/pipeline/) support;
 
-#### v2.7(24.11.2016)
+#### v2.7 - 24.11.2016
 
 Job DSL support;
 [OkHttp](https://square.github.io/okhttp/) migration;
 
-#### v2.6(25.09.2016)
+#### v2.6 - 25.09.2016
 
 sort test drop-down alphabetically;
 do 3 re-tries if received 500 from server;
 
-#### v2.5(04.07.2016)
+#### v2.5 - 04.07.2016
 
 full master/slave support - BZM job will be completely executed at JVM of selected node(master or slave).
 
-#### v2.4(02.06.2016)
+#### v2.4 - 02.06.2016
 
 using native jenkins interface for proxy configuration. 
       Go to "Manage Jenkins" -> "Manage Plugins" ->"Advanced".  

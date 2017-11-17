@@ -1,7 +1,9 @@
 #### v3.1 - 27.11.2017
 
 added `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.
-
+added `average throughput` and `90% response time` metrics to aggregate report;
+aggregate report values are rounded to 2 decimal places;
+ 
 Verification environment: Jenkins 2.73.2 LTS  
 
 #### v3.0 - 30.08.2017

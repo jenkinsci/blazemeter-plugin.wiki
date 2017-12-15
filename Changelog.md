@@ -1,3 +1,8 @@
+#### v3.2(Upcoming)  
+
+* Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
+  * complete old keys deprecation;
+
 #### v3.1 - 27.11.2017
 
 added `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.

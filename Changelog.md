@@ -1,7 +1,9 @@
 #### v4.0(Upcoming)  
 
 * Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
-  * complete old keys deprecation;
+  * complete old keys deprecation;  
+
+Verification environment: Jenkins ----
 
 #### v3.1 - 27.11.2017
 

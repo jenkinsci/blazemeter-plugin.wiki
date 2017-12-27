@@ -1,10 +1,5 @@
-Plugin has two log files, which can simplify debugging process in case of any issues with running test.
-
-`bzm-log` - it contains duplicate of the information from jenkins console
-
-`http-log` - contains plugin - BlazeMeter server communication.
-
-These files are kept in workspace. It's location differs depending on which kind of build(Freestyle job or pipeline) 
+Plugin has `bzm-log` file, which can simplify debugging process in case of any issues with running test.  
+These file is kept in workspace. It's location differs depending on which kind of build(Freestyle job or pipeline) 
 is run. 
 
 If you run Freestyle job, than you can use the following url:

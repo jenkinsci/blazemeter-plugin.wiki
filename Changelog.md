@@ -5,6 +5,7 @@
 * Combining `bzm-log` file with `http-log` file;  
   Resulting file will have name `bzm-log`.  
   See [Logging](https://github.com/jenkinsci/blazemeter-plugin/wiki/Logging)  for the file location.  
+* Snippet generator for Jenkins pipeline.  
 Verification environment: Jenkins ----
 
 #### v3.1 - 27.11.2017

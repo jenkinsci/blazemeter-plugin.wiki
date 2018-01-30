@@ -6,7 +6,7 @@
   Resulting file will have name `bzm-log`.  
   See [Logging](https://github.com/jenkinsci/blazemeter-plugin/wiki/Logging)  for the file location.  
 * Snippet generator for Jenkins pipeline.  
-* JDK 7 back-compatibility.
+* JDK 7 back-compatibility.  
 Verification environment: Jenkins ----
 
 #### v3.1 - 27.11.2017

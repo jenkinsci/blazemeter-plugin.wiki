@@ -1,4 +1,4 @@
-#### v4.0(Upcoming)  
+#### v4.0 - 23.02.2018
 
 * Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
   * complete old keys deprecation;  

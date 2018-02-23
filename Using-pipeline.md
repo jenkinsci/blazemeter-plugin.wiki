@@ -24,7 +24,7 @@ Parameters:
 `serverUrl` is an optional parameter beginning from v3.0 of the plugin. But if `serverUrl` is present in the script - it is required and should be equal to the value from `Manage Jenkins`->`Configure system`(`https://a.blazemeter.com` by default).
 
 
-*before v3.0 or v3.0 with old API key:
+#before v3.0 or v3.0 with old API key:
 
  node('master') {
      stage ('BlazeMeter test'){

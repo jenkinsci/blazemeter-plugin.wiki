@@ -1,7 +1,7 @@
 #### v4.0 - 23.02.2018
 
 * Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
-  * complete old keys deprecation;  
+  * **complete old keys deprecation;**  
 * Combining `bzm-log` file with `http-log` file;  
   Resulting file will have name `bzm-log`.  
   See [Logging](https://github.com/jenkinsci/blazemeter-plugin/wiki/Logging)  for the file location.  

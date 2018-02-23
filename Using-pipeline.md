@@ -1,6 +1,6 @@
 ## since v4.0:
 
-You can use [Snippet Generator](https://jenkins.io/blog/2016/05/31/pipeline-snippetizer/) for automatically generate your pipeline code.
+You can use [Snippet Generator](https://jenkins.io/blog/2016/05/31/pipeline-snippetizer/) for automatically generate your pipeline script.
 
 ## since v3.0 with new API key:
 

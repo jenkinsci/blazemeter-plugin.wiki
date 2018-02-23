@@ -38,7 +38,7 @@ Use the following samples if going to store Job configuration as Groovy DSL.
        }
     }
 
-###### Since v.2.7, v.3.0 with old API key
+### Since v.2.7, v.3.0 with old API key
 
     job('bza-from-dsl'){
        steps{
@@ -61,7 +61,7 @@ Use the following samples if going to store Job configuration as Groovy DSL.
        }
     }
 
-###### Before v.2.7
+### Before v.2.7
 
     def jobName = 'bzm-dsl'
     job(jobName) {

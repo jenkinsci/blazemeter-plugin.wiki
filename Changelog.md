@@ -2,8 +2,7 @@
 
 * Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
   * **complete old keys deprecation;**  
-* Combining `bzm-log` file with `http-log` file;  
-  Resulting file will have name `bzm-log`.  
+* Combining `bzm-log` file with `http-log` file; Resulting file will have name `bzm-log`.  
   See [Logging](https://github.com/jenkinsci/blazemeter-plugin/wiki/Logging)  for the file location.  
 * `Fixed`: Snippet generator for Jenkins pipeline.  
 * JDK 7 back-compatibility.  

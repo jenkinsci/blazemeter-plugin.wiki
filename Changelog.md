@@ -6,12 +6,13 @@
   See [Logging](https://github.com/jenkinsci/blazemeter-plugin/wiki/Logging)  for the file location.  
 * `Fixed`: Snippet generator for Jenkins pipeline.  
 * JDK 7 back-compatibility.  
+Verification environment: Jenkins 2.89.3  
 
 #### v3.1 - 27.11.2017
 
-added `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.
-added `average throughput` and `90% response time` metrics to aggregate report;
-aggregate report values are rounded to 2 decimal places;
+- `Added`: `workspace` selector to job configuration: users can select BlazeMeter workspace to fetch tests from.
+- `Added`: `average throughput` and `90% response time` metrics to aggregate report;
+- Aggregate report values are rounded to 2 decimal places;
  
 Verification environment: Jenkins 2.73.2 LTS  
 

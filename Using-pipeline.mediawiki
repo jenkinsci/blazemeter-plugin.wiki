@@ -1,5 +1,6 @@
 *since v3.0 with new API key:
 
+```
  node('master') {
      stage ('BlazeMeter test'){
      blazeMeterTest credentialsId:'jenkins_Id_Of_New_API_key',
@@ -13,9 +14,9 @@
      getJunit:false
      }
  }
+```
 
-
-'credentialsId' is Jenkins internal unique ID by which credentials (New API keys) are identified from jobs and other configuration.
+`credentialsId` is Jenkins internal unique ID by which credentials (New API keys) are identified from jobs and other configuration.
 
 `serverUrl` is an optional parameter beginning from v3.0 of the plugin. But if `serverUrl` is present in the script - it is required and should be equal to the value from `Manage Jenkins`->`Configure system`(`https://a.blazemeter.com` by default).
 

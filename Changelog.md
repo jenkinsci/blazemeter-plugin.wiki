@@ -1,5 +1,6 @@
 #### v4.0 - 23.02.2018
 
+- `FEATURE`: Search tests in `Tests` dropdown
 - `CHANGES`: Migration to [blazemeter-api-client](https://github.com/Blazemeter/blazemeter-api-client) 
   * **complete old keys deprecation;**  
 - `CHANGES`: Combining `bzm-log` file with `http-log` file; Resulting file will have name `bzm-log`.  

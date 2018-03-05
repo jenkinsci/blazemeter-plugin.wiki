@@ -1,6 +1,6 @@
 #### v4.1 - upcoming
 
-- `FIXED` - Links to BlazeMeter reports when job have 2 or more `blazeMeterTest` steps
+- `FIXED` - Links to BlazeMeter reports when job have 2 or more `blazeMeterTest` steps. [Isse 49195](https://issues.jenkins-ci.org/browse/JENKINS-49195)
 - `FIXED` - `bzm-log` file contains logs only from one Master
 - `CHANGES` - update `blazemeter-api-client` dependency to version 1.6
 

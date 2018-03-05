@@ -1,3 +1,8 @@
+#### v4.1 - upcoming
+-`FIXED` - Links to BlazeMeter reports when job have 2 or more `blazeMeterTest` steps;
+-`FIXED` - `bzm-log` file contains logs only from one Master;
+-`CHANGES` - update `blazemeter-api-client` dependency to version 1.6;
+
 #### v4.0 - 23.02.2018
 
 - `FEATURE`: Search tests in `Tests` dropdown

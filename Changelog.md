@@ -1,4 +1,4 @@
-#### v4.1 - upcoming
+#### v4.1 - 21.03.2018
 
 - `FIXED` - Links to BlazeMeter reports when job have 2 or more `blazeMeterTest` steps. [BUG #49195](https://issues.jenkins-ci.org/browse/JENKINS-49195)
 - `FIXED` - `bzm-log` file contains logs only from one Master
